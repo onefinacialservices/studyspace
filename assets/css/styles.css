@@ -142,9 +142,9 @@ img {
   width: 118px;
   height: 66px;
   border-radius: 12px;
-  background: #070f1e;
-  border: 1px solid #1b2942;
-  box-shadow: 0 6px 18px #0b1a3322, inset 0 0 0 1px #ffffff08;
+  background: #fff;
+  border: 1px solid #e8edf5;
+  box-shadow: 0 6px 18px #0b1a3320;
   overflow: hidden;
 }
 
